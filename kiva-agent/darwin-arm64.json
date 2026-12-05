@@ -1,0 +1,15 @@
+{
+  "currentRelease": "0.0.2",
+  "releases": [
+    {
+      "version": "0.0.2",
+      "updateTo": {
+        "version": "0.0.2",
+        "pub_date": "2026-12-05T11:13:43Z",
+        "notes": "Kiva Agent now keeps itself up to date.\n\n## What's new\n\n- **Updates by itself.** The app checks for a new version when it starts and every few hours, and downloads it in the background. When it is ready, the window says so: restart to use it, or it is installed the next time you quit. An update is installed only if Docyrus, Inc. signed it.\n\n## Install\n\nAlready on 0.0.1? Download this version once by hand: 0.0.1 came out before the app could update itself. From here on it updates itself.\n\nOpen `Kiva-Agent-0.0.2-arm64.dmg` and drag Kiva Agent to Applications, replacing the one you have. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n",
+        "name": "Kiva Agent v0.0.2",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.2/Kiva-Agent-0.0.2-mac-arm64.zip"
+      }
+    }
+  ]
+}
