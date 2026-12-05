@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.4",
+  "currentRelease": "0.0.5",
   "releases": [
     {
       "version": "0.0.2",
@@ -29,6 +29,16 @@
         "notes": "Kiva Agent brings your KIVA notifications to the app, and the agent can look at the canvas and use the tools pages offer it.\n\n## What's new\n\n- **Notifications.** The bell on the rail shows your notifications in KIVA. Open on a notification from an app opens that app on the canvas, or brings its tab to the front, and hands it the notification. A click on its desktop notification does the same. A notification that arrives while an app's tab is open goes to that app too.\n- **The agent first on the rail.** Kiva Agent's button is at the top of the rail, and the notifications bell is under it.\n- **Canvas screenshots.** The agent can take a picture of a canvas tab, as you see it, and look at it, to check how a page, a slide, a diagram or an app looks. Screenshots are kept in your workspace's `.tmp/screenshots` folder, which is never synced to KIVA. The picture is taken even while the window is behind others.\n- **Tools that pages offer.** A website or a KIVA app on the canvas can offer the agent tools of its own (WebMCP). The agent lists and uses them, keeps the tools of two tabs apart, and asks you before a tool changes something.\n\n## Fixed\n\n- A new app or web page tab no longer reports an error while it starts loading.\n\n## Install\n\nOn 0.0.3 or 0.0.2, the app updates itself: restart it when the window says the update is ready.\n\nOtherwise open `Kiva-Agent-0.0.4-arm64.dmg` and drag Kiva Agent to Applications, replacing the one you have. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n",
         "name": "Kiva Agent v0.0.4",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.4/Kiva-Agent-0.0.4-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.5",
+      "updateTo": {
+        "version": "0.0.5",
+        "pub_date": "2026-12-05T21:00:03Z",
+        "notes": "Kiva Agent puts all of your KIVA apps one click away on the rail, and shows each app with its own icon.\n\n## What's new\n\n- **Apps on the rail.** The Apps button, under Files, lists all of your KIVA apps, as More Apps does in the KIVA web app's sidebar. Picking one opens it on the canvas, or brings its tab to the front when it is open already.\n- **Each app's own icon.** An app's canvas tabs, its pins on the rail and its row in Apps show the app's logo, or its icon on its colour, as KIVA's sidebar does. An icon you pick for a tab under Icon and color still wins.\n\n## Install\n\nOn 0.0.4, 0.0.3 or 0.0.2, the app updates itself: restart it when the window says the update is ready.\n\nOtherwise open `Kiva-Agent-0.0.5-arm64.dmg` and drag Kiva Agent to Applications, replacing the one you have. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n",
+        "name": "Kiva Agent v0.0.5",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.5/Kiva-Agent-0.0.5-mac-arm64.zip"
       }
     }
   ]
