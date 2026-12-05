@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.3",
+  "currentRelease": "0.0.4",
   "releases": [
     {
       "version": "0.0.2",
@@ -19,6 +19,16 @@
         "notes": "Kiva Agent opens your KIVA apps on the canvas.\n\n## What's new\n\n- **KIVA apps on the canvas.** Your tenant's apps, such as Sales CRM or Project Management, open in a canvas tab, signed in as you, as KIVA shows them. Ask the agent to open one, on the page you want (\"open the CRM on my leads\"), and use it there yourself. The agent can use it too, with its browser tools, and asks you before it changes records through an app.\n- **Copy and Read aloud.** Under each of the agent's replies, Copy copies the reply and Read aloud reads it to you.\n- **A clearer icon.** The KV mark is larger in the app icon.\n\n## Install\n\nOn 0.0.2, the app updates itself: restart it when the window says the update is ready.\n\nOtherwise open `Kiva-Agent-0.0.3-arm64.dmg` and drag Kiva Agent to Applications, replacing the one you have. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n",
         "name": "Kiva Agent v0.0.3",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.3/Kiva-Agent-0.0.3-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.4",
+      "updateTo": {
+        "version": "0.0.4",
+        "pub_date": "2026-12-05T18:21:47Z",
+        "notes": "Kiva Agent brings your KIVA notifications to the app, and the agent can look at the canvas and use the tools pages offer it.\n\n## What's new\n\n- **Notifications.** The bell on the rail shows your notifications in KIVA. Open on a notification from an app opens that app on the canvas, or brings its tab to the front, and hands it the notification. A click on its desktop notification does the same. A notification that arrives while an app's tab is open goes to that app too.\n- **The agent first on the rail.** Kiva Agent's button is at the top of the rail, and the notifications bell is under it.\n- **Canvas screenshots.** The agent can take a picture of a canvas tab, as you see it, and look at it, to check how a page, a slide, a diagram or an app looks. Screenshots are kept in your workspace's `.tmp/screenshots` folder, which is never synced to KIVA. The picture is taken even while the window is behind others.\n- **Tools that pages offer.** A website or a KIVA app on the canvas can offer the agent tools of its own (WebMCP). The agent lists and uses them, keeps the tools of two tabs apart, and asks you before a tool changes something.\n\n## Fixed\n\n- A new app or web page tab no longer reports an error while it starts loading.\n\n## Install\n\nOn 0.0.3 or 0.0.2, the app updates itself: restart it when the window says the update is ready.\n\nOtherwise open `Kiva-Agent-0.0.4-arm64.dmg` and drag Kiva Agent to Applications, replacing the one you have. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n",
+        "name": "Kiva Agent v0.0.4",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.4/Kiva-Agent-0.0.4-mac-arm64.zip"
       }
     }
   ]
