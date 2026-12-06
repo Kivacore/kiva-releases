@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.7",
+  "currentRelease": "0.0.8",
   "releases": [
     {
       "version": "0.0.2",
@@ -59,6 +59,16 @@
         "notes": "Kiva Agent is now KIVA Work, with a new welcome screen. Your sign-in, your folders and your conversations carry over.\n\n## What's new\n\n- **KIVA Work.** The app is KIVA Work, an Agentic Business Operations Environment, and the AI agent in it is KIVA Work Agent. You stay signed in, each account keeps its folder, and your saved conversations open as before.\n- **A new welcome screen.** Signed out, the app shows KIVA Work on an indigo panel, beside the Sign in with KIVA card.\n- **Beta.** KIVA Work Agent is in beta, and the notice before you start says so. If you accepted the notice before, you are not asked again.\n\nThe in-app `kiva` is Kiva CLI 1.1.0.\n\n## Install\n\nOn 0.0.6, 0.0.5, 0.0.4, 0.0.3 or 0.0.2, the app updates itself: restart it when the window says the update is ready.\n\nOtherwise open `KIVA-Work-0.0.7-arm64.dmg` and drag KIVA Work to Applications. If Kiva Agent is there from an earlier version, move it to the Trash: KIVA Work keeps its sign-in and folders. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n",
         "name": "KIVA Work v0.0.7",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.7/KIVA-Work-0.0.7-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.8",
+      "updateTo": {
+        "version": "0.0.8",
+        "pub_date": "2026-12-06T17:19:29Z",
+        "notes": "KIVA Work comes to Linux.\n\n## What's new\n\n- **Linux.** KIVA Work installs on Ubuntu, Debian and other Linux distributions that use .deb packages, on x64 and arm64 computers. Sign in with KIVA, your workspace folder and its sync with KIVA work as on a Mac.\n\nOn a Mac nothing else changes.\n\n## Install\n\n### Mac\n\nOn 0.0.7 or earlier, from 0.0.2, the app updates itself: restart it when the window says the update is ready.\n\nOtherwise open `KIVA-Work-0.0.8-arm64.dmg` and drag KIVA Work to Applications. The app is signed by Docyrus, Inc. and notarized by Apple.\n\n- Needs a Mac with Apple silicon and macOS 12 or later.\n\n### Linux\n\nDownload the package for your computer, `KIVA-Work-0.0.8-linux-amd64.deb` for x64 (most PCs) or `KIVA-Work-0.0.8-linux-arm64.deb` for arm64, and install it from its folder:\n\n```bash\nsudo apt install ./KIVA-Work-0.0.8-linux-amd64.deb\n```\n\nThen open KIVA Work from your applications. It does not update itself yet: install the next version's package the same way, and your sign-in and folders stay.\n\n- Needs a 64-bit Debian-based Linux with a desktop, such as Ubuntu 24.04 or Debian 13.\n- Keep your desktop's keyring (GNOME Keyring or KWallet) on: it is what keeps your sign-in encrypted.\n",
+        "name": "KIVA Work v0.0.8",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.8/KIVA-Work-0.0.8-mac-arm64.zip"
       }
     }
   ]
