@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.14",
+  "currentRelease": "0.0.15",
   "releases": [
     {
       "version": "0.0.2",
@@ -129,6 +129,16 @@
         "notes": "KIVA Work 0.0.14 adds an account menu with Settings, keeps private files on your computer, and saves larger files to KIVA.\n\n## What's new\n\n- **Account menu.** Click your picture at the bottom of the rail to see the tenant and the email you are signed in with, and to open Profile, Settings or Log out. Settings opens your tenant's settings on kiva.app in your browser. Only the tenant's admins see it.\n- **Private files.** The `Private` folder at the top of your workspace stays on this computer and is never saved to KIVA. In Files, choose **Add files privately…** or drop files on the folder. A private file can be up to 250 MB.\n- **Larger files saved to KIVA.** The workspace now saves files of up to 32 MB each, and up to 10,000 files at once.\n- **Switching tenant.** Choosing another tenant in My Profile now works: KIVA Work signs you in again for that tenant.\n- **Chats.** The Chats button on the rail opens your saved conversations beside it, with a search.\n- **Canvas.** A message applies to what you have selected on the canvas. Full screen hides the conversation instead of covering the window, and a save that conflicts with a change in KIVA now says so.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.13, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.14-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.14-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.14-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.14-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.14",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.14/KIVA-Work-0.0.14-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.15",
+      "updateTo": {
+        "version": "0.0.15",
+        "pub_date": "2026-12-09T21:56:26Z",
+        "notes": "KIVA Work 0.0.15 adds menus to the files in Files and to the docbooks and docs in Docspace, and lets you hand any of them to the agent.\n\n## What's new\n\n- **A menu on every file and folder.** In Files, right-click a file or folder, or click its **…** button, to open it on the canvas or in the app your computer opens it with, show it in Finder or File Explorer, copy its path, rename it, move it to another folder, or move it to the Trash or Recycle Bin.\n- **A menu on every docbook and doc.** In Docspace, right-click a docbook or a doc, or click its **…** button, to open it, follow a doc, add a document or docbook, rename it, archive or restore it, or delete it. Only an empty docbook or doc can be deleted; for one that holds anything, KIVA Work offers to archive it instead.\n- **Share from Docspace.** **Share…** in a docbook's or doc's menu shows who it is shared with, finds people by name or email, and adds or removes them.\n- **Send to agent.** **Send to agent** in either menu puts the file's path, or a link to the docbook or doc, in your message, so you can ask the agent to work on it or use it as a reference.\n- **Doc links open on the canvas.** Click a link to a doc in the conversation, in your message or in the agent's reply, to open the doc on the canvas.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.14, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.15-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.15-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.15-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.15-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.15",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.15/KIVA-Work-0.0.15-mac-arm64.zip"
       }
     }
   ]
