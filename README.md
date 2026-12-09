@@ -1,3 +1,3 @@
-# Docyrus Releases
+# KIVA Releases
 
 Installer downloads for the Docyrus desktop app.
