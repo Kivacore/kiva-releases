@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.13",
+  "currentRelease": "0.0.14",
   "releases": [
     {
       "version": "0.0.2",
@@ -119,6 +119,16 @@
         "notes": "KIVA Work Agent can now create, read and edit Word documents and Excel workbooks directly in your workspace.\n\n## What's new\n\n- **Word documents.** Ask the agent to update a proposal, add a heading or table, or replace a name throughout a document. It can search the body and, when needed, headers, footers, notes and comments.\n- **Excel workbooks.** Ask the agent to read a range, update a budget, check a formula or format a worksheet. It can also add or remove charts in a new copy of the workbook.\n- **Revised copies.** Ask the agent to save the result under a new filename to keep the original. For example, “Change the hosting cost to 60 in budget.xlsx, save it as revised-budget.xlsx, and tell me the new total.”\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.12, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.13-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.13-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.13-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.13-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.13",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.13/KIVA-Work-0.0.13-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.14",
+      "updateTo": {
+        "version": "0.0.14",
+        "pub_date": "2026-12-09T14:49:54Z",
+        "notes": "KIVA Work 0.0.14 adds an account menu with Settings, keeps private files on your computer, and saves larger files to KIVA.\n\n## What's new\n\n- **Account menu.** Click your picture at the bottom of the rail to see the tenant and the email you are signed in with, and to open Profile, Settings or Log out. Settings opens your tenant's settings on kiva.app in your browser. Only the tenant's admins see it.\n- **Private files.** The `Private` folder at the top of your workspace stays on this computer and is never saved to KIVA. In Files, choose **Add files privately…** or drop files on the folder. A private file can be up to 250 MB.\n- **Larger files saved to KIVA.** The workspace now saves files of up to 32 MB each, and up to 10,000 files at once.\n- **Switching tenant.** Choosing another tenant in My Profile now works: KIVA Work signs you in again for that tenant.\n- **Chats.** The Chats button on the rail opens your saved conversations beside it, with a search.\n- **Canvas.** A message applies to what you have selected on the canvas. Full screen hides the conversation instead of covering the window, and a save that conflicts with a change in KIVA now says so.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.13, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.14-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.14-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.14-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.14-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.14",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.14/KIVA-Work-0.0.14-mac-arm64.zip"
       }
     }
   ]
