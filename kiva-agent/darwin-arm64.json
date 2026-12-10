@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.16",
+  "currentRelease": "0.0.17",
   "releases": [
     {
       "version": "0.0.2",
@@ -149,6 +149,16 @@
         "notes": "KIVA Work 0.0.16 gives the dashboards the agent builds on the canvas new charts, KPI cards, pivot calendars, and tables you can sort and group.\n\n## What's new\n\n- **New charts.** Dashboards draw their charts anew, and the agent can add scatter, bar-and-line, gauge, radial, heatmap, sunburst, waterfall, box plot and candlestick charts, a Gantt timeline you pan and zoom, and a world map shaded by country.\n- **KPI cards.** A dashboard's numbers stand on cards, one alone or several in a row.\n- **Pivot calendars.** A pivot calendar totals one or two measures for each day or month, by group if you like. Switch between its views and move through time.\n- **Tables you sort and group.** Each column of a dashboard's table has a menu to sort, group or pin it. A grouped table totals each group, and a long table shows 25 rows at a time.\n- **In your language.** The new charts, cards, calendars and tables write their words, numbers and dates in KIVA Work's language.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.15, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.16-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.16-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.16-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.16-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.16",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.16/KIVA-Work-0.0.16-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.17",
+      "updateTo": {
+        "version": "0.0.17",
+        "pub_date": "2026-12-10T21:31:07Z",
+        "notes": "KIVA Work 0.0.17 adds a page of everything KIVA Work can do, a question mark away on the rail.\n\n## What's new\n\n- **What KIVA Work can do.** The question mark above Connected Apps on the rail opens a page of KIVA Work's features, area by area: the Desktop App, your data, maps, the canvas, documents, spreadsheets, presentations, dashboards, email, files, saving and sharing, and safety. What's new since the last update is marked New, and Good to know says what KIVA Work can't do yet. Jump to takes you to an area, and the question mark again or the close button puts the page away.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.16, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.17-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.17-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.17-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.17-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.17",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.17/KIVA-Work-0.0.17-mac-arm64.zip"
       }
     }
   ]
