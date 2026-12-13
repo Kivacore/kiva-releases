@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.20",
+  "currentRelease": "0.0.21",
   "releases": [
     {
       "version": "0.0.2",
@@ -189,6 +189,16 @@
         "notes": "KIVA Work 0.0.20 runs KIVA Work Agent on the AI subscriptions, API keys and gateways you already have, beside the KIVA AI Gateway.\n\n## What's new\n\n- **Your own AI logins and API keys.** Preferences → **AI Logins and API Keys** connects ChatGPT by signing in, Kimi Code and Radius by signing in or with an API key, and Z.ai, MiniMax, Qwen Token Plan (Team or Individual), OpenCode Go, OpenCode Zen, Vercel AI Gateway and Cloudflare AI Gateway with an API key. Sign-ins and keys stay on this computer, encrypted, and the agent's calls on them go from this computer to the provider. The KIVA AI Gateway stays the default.\n- **Models by where they run.** The model picker groups its models under the KIVA AI Gateway and each provider you connected, each with its logo, and offers a search when there are many.\n- **Conversations kept on this computer.** A conversation on your own login or key is kept in your workspace folder, in `.kiva/sessions`, and is not uploaded to KIVA. History lists these conversations beside your KIVA AI Gateway ones, each with its provider's logo.\n- **Skills of apps and connectors.** KIVA Work keeps the skills of your workspace's apps and connectors in your workspace folder, and the agent reads an app's or connector's skill before it works with it.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.19, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.20-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.20-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.20-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.20-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.20",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.20/KIVA-Work-0.0.20-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.21",
+      "updateTo": {
+        "version": "0.0.21",
+        "pub_date": "2026-12-13T15:23:11Z",
+        "notes": "KIVA Work 0.0.21 lets you choose how much KIVA Work Agent reasons, and adds Appearance and Skills to Preferences.\n\n## What's new\n\n- **Reasoning effort.** The model picker has an effort slider with one stop for each reasoning level the chosen model offers. A conversation runs at the effort you chose, and you can change it during the conversation. Each model keeps its own level.\n- **Appearance.** Preferences → **Appearance** sets the app theme (Light, Dark or System), the UI font size from 12 to 20 px, and, on a Mac, font smoothing. They apply on this computer only.\n- **Skills.** Preferences → **Skills** lists the skills KIVA Work Agent reads before it works on something, in four groups: KIVA Platform Skills, KIVA Work Skills, and the skills of your connectors and apps that KIVA Work keeps on this computer. A search finds a skill by its name, its description or its app or connector.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.20, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.21-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.21-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.21-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.21-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.21",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.21/KIVA-Work-0.0.21-mac-arm64.zip"
       }
     }
   ]
