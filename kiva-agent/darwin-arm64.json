@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.21",
+  "currentRelease": "0.0.22",
   "releases": [
     {
       "version": "0.0.2",
@@ -199,6 +199,16 @@
         "notes": "KIVA Work 0.0.21 lets you choose how much KIVA Work Agent reasons, and adds Appearance and Skills to Preferences.\n\n## What's new\n\n- **Reasoning effort.** The model picker has an effort slider with one stop for each reasoning level the chosen model offers. A conversation runs at the effort you chose, and you can change it during the conversation. Each model keeps its own level.\n- **Appearance.** Preferences → **Appearance** sets the app theme (Light, Dark or System), the UI font size from 12 to 20 px, and, on a Mac, font smoothing. They apply on this computer only.\n- **Skills.** Preferences → **Skills** lists the skills KIVA Work Agent reads before it works on something, in four groups: KIVA Platform Skills, KIVA Work Skills, and the skills of your connectors and apps that KIVA Work keeps on this computer. A search finds a skill by its name, its description or its app or connector.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.20, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.21-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.21-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.21-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.21-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.21",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.21/KIVA-Work-0.0.21-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.22",
+      "updateTo": {
+        "version": "0.0.22",
+        "pub_date": "2026-12-14T13:18:46Z",
+        "notes": "KIVA Work 0.0.22 lets you mention people and things in a message with @, and pick a skill with /. It also fixes a window that sometimes opened blank.\n\n## What's new\n\n- **Mentions.** Type **@** in the message box to mention a member of your tenant, a team, a contact, a doc or docbook from Docspace, a file or folder of your workspace, or one of your apps. The menu narrows as you type. ↑ ↓ choose a row, ← → or Tab switch between People, Docs, Files and Apps, Enter picks it and Esc closes the menu. What you pick shows as a chip, and KIVA Work Agent gets it as a link it can read. A mention only gives the agent context: nobody is notified.\n- **@ on its own** first offers what is open on the canvas and the things you mentioned recently.\n- **Skills.** Type **/** to pick one of the skills KIVA Work Agent reads. It reads that skill before it starts on your message.\n- **Chips in your messages.** In a message you sent, a doc, a file or an app opens from its chip.\n\n## Fixes\n\n- KIVA Work no longer sometimes opens to a blank window at launch. On 0.0.21, View → **Force Reload** gets past it.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.21, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.22-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.22-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.22-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.22-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.22",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.22/KIVA-Work-0.0.22-mac-arm64.zip"
       }
     }
   ]
