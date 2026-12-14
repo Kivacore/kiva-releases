@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.22",
+  "currentRelease": "0.0.23",
   "releases": [
     {
       "version": "0.0.2",
@@ -209,6 +209,16 @@
         "notes": "KIVA Work 0.0.22 lets you mention people and things in a message with @, and pick a skill with /. It also fixes a window that sometimes opened blank.\n\n## What's new\n\n- **Mentions.** Type **@** in the message box to mention a member of your tenant, a team, a contact, a doc or docbook from Docspace, a file or folder of your workspace, or one of your apps. The menu narrows as you type. ↑ ↓ choose a row, ← → or Tab switch between People, Docs, Files and Apps, Enter picks it and Esc closes the menu. What you pick shows as a chip, and KIVA Work Agent gets it as a link it can read. A mention only gives the agent context: nobody is notified.\n- **@ on its own** first offers what is open on the canvas and the things you mentioned recently.\n- **Skills.** Type **/** to pick one of the skills KIVA Work Agent reads. It reads that skill before it starts on your message.\n- **Chips in your messages.** In a message you sent, a doc, a file or an app opens from its chip.\n\n## Fixes\n\n- KIVA Work no longer sometimes opens to a blank window at launch. On 0.0.21, View → **Force Reload** gets past it.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.21, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.22-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.22-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.22-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.22-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.22",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.22/KIVA-Work-0.0.22-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.23",
+      "updateTo": {
+        "version": "0.0.23",
+        "pub_date": "2026-12-14T18:58:07Z",
+        "notes": "KIVA Work 0.0.23 lets KIVA Work Agent use your organization's MCP servers, shows at the top of the conversation which ones it can use, and opens the pages, decks, dashboards and reports it made straight from Files.\n\n## What's new\n\n- **MCP servers.** KIVA Work Agent can use your organization's MCP servers through your own connections. It calls their tools from short scripts. A tool that needs your approval waits on an approval card, and a server's questions show as a form.\n- **The MCP button.** The plug button at the top of the conversation shows how many MCP servers the agent can use. Click it to see them with their tools, and to connect more accounts on kiva.app. Admins can also manage the servers from there.\n- **Preferences → MCP Servers** lists the servers and whether your account is connected to each, with the same links.\n- **Scripts in the conversation.** A script the agent runs shows as a **Script** row, like its other tool calls, with each MCP call inside it.\n- **KIVA's mark.** While the agent works, KIVA's mark moves next to its status at the top and on its reasoning. It turns gray when the work is done.\n- **Files** opens the pages, decks, dashboards and reports the agent made, without asking the agent.\n- **What KIVA Work can do** (the **?** on the side panel) starts with a video of KIVA Work, in English or Turkish, and has an area for KIVA Work for Chrome with its own video.\n- **History** is in the side panel's **Chats** only. The conversation's top bar no longer has a History button of its own.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.22, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.23-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.23-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.23-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.23-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.23",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.23/KIVA-Work-0.0.23-mac-arm64.zip"
       }
     }
   ]
