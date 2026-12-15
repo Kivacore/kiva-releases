@@ -1,5 +1,5 @@
 {
-  "currentRelease": "0.0.24",
+  "currentRelease": "0.0.25",
   "releases": [
     {
       "version": "0.0.2",
@@ -229,6 +229,16 @@
         "notes": "KIVA Work 0.0.24 lets the pages KIVA Work Agent makes run MCP tools that need your approval: KIVA asks you first, in a dialog of its own.\n\n## What's new\n\n- **Approval on pages.** A button on a page the agent made can run an MCP tool that needs your approval, such as moving an email to the trash. KIVA shows the tool and the exact values the page sends, and the tool runs only if you click **Allow**. KIVA asks only right after you click in the page you're looking at, and about one action at a time.\n- **The server's questions.** When a tool you allowed asks you something on the way, such as Gmail's \"Move this message to the trash?\", KIVA shows the question in a second dialog. The tool goes on with your answer.\n- **What KIVA Work can do** (the **?** on the side panel) now covers what came since 10 December, such as parallel sessions, your own AI logins, projects, tasks and the calendar on the canvas, the Terminal tab and your organization's MCP servers.\n\n## Fixes\n\n- Changing a member's roles in **Manage organization** no longer changes their other profile fields.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.23, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.24-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.24-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.24-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.24-linux-arm64.deb`.\n",
         "name": "KIVA Work v0.0.24",
         "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.24/KIVA-Work-0.0.24-mac-arm64.zip"
+      }
+    },
+    {
+      "version": "0.0.25",
+      "updateTo": {
+        "version": "0.0.25",
+        "pub_date": "2026-12-15T12:49:44Z",
+        "notes": "KIVA Work 0.0.25 shows how full the agent's context is, lets you change the AI model in the middle of a chat, and adds your AI credits to Preferences.\n\n## What's new\n\n- **Context ring.** A small ring beside **Send** shows how much of its context the agent is using. Point at it to see the size and what is left, with **Compact now** and **Start new chat**.\n- **/compact.** Type `/compact`, or pick it from the **/** menu, to have the agent summarize the older messages of a chat. The latest messages stay word for word. You can say what to keep, such as `/compact keep the invoice numbers`.\n- **Change the model in a chat.** Pick another model of the same provider and it answers from your next message. If the chat is too long for it, the current model summarizes the older messages first.\n- **Change the provider in a chat.** To go from the KIVA AI Gateway to your own AI login, or the other way, KIVA Work summarizes the chat and continues in a new one. What you were writing stays in the message box, and the old chat stays in your chats.\n- **Preferences → Usage** shows your AI credits and your workspace's for this month, and what was used in all months. Admins also see what each person used this month.\n- **Pin from the menus.** Docs in **Docspace** and files in **Files** have **Pin** and **Unpin** in their menus, so you can pin one without opening it.\n\n## Install or update\n\n- **macOS on Apple silicon.** In KIVA Work 0.0.24, click **Update** when it appears, then **Restart** when the download finishes. For a fresh installation, open `KIVA-Work-0.0.25-arm64.dmg` and drag KIVA Work to Applications.\n- **Windows x64.** Run `KIVA-Work-0.0.25-win-x64-setup.exe` to install or update KIVA Work. The installer is unsigned and Windows may show a SmartScreen prompt.\n- **Debian or Ubuntu.** Download the package for your architecture and install it from the download folder with `sudo apt install ./KIVA-Work-0.0.25-linux-amd64.deb` or `sudo apt install ./KIVA-Work-0.0.25-linux-arm64.deb`.\n",
+        "name": "KIVA Work v0.0.25",
+        "url": "https://github.com/Kivacore/kiva-releases/releases/download/kiva-agent-v0.0.25/KIVA-Work-0.0.25-mac-arm64.zip"
       }
     }
   ]
