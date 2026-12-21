@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>KIVA Work Native</title>
         <sparkle:bundleIdentifier>com.docyrus.kiva-work</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.1</title>
-            <pubDate>Mon, 21 Dec 2026 16:49:59 +0300</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <title>0.1.2</title>
+            <pubDate>Mon, 21 Dec 2026 16:56:49 +0300</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.1/KIVA-Work-Native-0.1.1-mac-arm64.dmg" length="116162261" type="application/octet-stream" sparkle:edSignature="lMY+s3Q9RrWrde2I1JWg+JbrTYDWVHnKB7gfzwRJNuGWndlxpu5RG6iFqkZW2RUtTRpup1QSVvBAfikPXyQiDw=="></enclosure>
+            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.2/KIVA-Work-Native-0.1.2-mac-arm64.dmg" length="116161685" type="application/octet-stream" sparkle:edSignature="LSPtJ2zXI58KpRchrOGIDHIy0M09QypJXPMlVXnC9ceAdsC52mzg50a8P0fTAQqaFrLD34i/DhdHiQXzsvsNBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 05DEyldVdC7mvbHtNUTpYIdy7J6QSPsp1vnfFKFLAD1M1RBeYzqnzRGXo75ArVjmiIYU9ZLucfR8/IXmOmfbAg==
+edSignature: Dg8abS2ZLNILS58OW8DU19jvHSh12sZI+mzM7DhkVOCTuHpC1SlVnqaQMkhmbssXW84imyODmU5g4qpxcTYkDw==
 length: 1253
 -->
