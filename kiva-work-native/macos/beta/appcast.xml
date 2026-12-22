@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>KIVA Work Native</title>
         <sparkle:bundleIdentifier>com.docyrus.kiva-work</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.4</title>
-            <pubDate>Tue, 22 Dec 2026 09:24:33 +0300</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <title>0.1.5</title>
+            <pubDate>Tue, 22 Dec 2026 22:13:21 +0300</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p><strong>Account and Sync is now in Preferences.</strong> Press ⇧⌘, to manage your workspace, sync files and see AI and integration checks in one place.</p>
-<p>When automatic checks are enabled, KIVA Work Native now checks for updates on every normal launch. The new tab shows your installed version and last check time. You still choose when to install.</p>
+            <description><![CDATA[<p><strong>Type @ or / in the agent prompt</strong> to see suggestions. Mentions now show active workspace members only.</p>
+<p>Open administrator announcements again from Notifications. You can also save and share Canvas documents and see who can access a page.</p>
 ]]></description>
-            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.4/KIVA-Work-Native-0.1.4-mac-arm64.dmg" length="116017122" type="application/octet-stream" sparkle:edSignature="bvFpWzjs1nA3NYGYFAUadMj20afacfoNg03+VB4r39HyxowbwcH7tK1VZr6xz1JcfJIwftGbhcJMLeN9gqF5Bw=="></enclosure>
+            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.5/KIVA-Work-Native-0.1.5-mac-arm64.dmg" length="116720754" type="application/octet-stream" sparkle:edSignature="kt0/3/CmGYS5I9+S3MW6dTCbMWzt55ytbc6zsK0TLQIHtgV1ka1MPLK9bpuaVSVsNz8FedMpwJDr/mvZLkcjAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZpY0POAVCIhy0z+yA3MwniEYXnY24v+R8pL82PYOKBsy/Aq38KBxCXamulPRmM/axiHYUuhJS5D66NZ3mmkYDg==
-length: 1670
+edSignature: cJ2jUNJO7z6O8Cknw8sakc1ZNmW7k5/ykZnHKBoEqJEIyUwpgGG09Vw6aDvQVJfJ/Zrzu2F5JIiEY+PWjo/1BA==
+length: 1572
 -->
