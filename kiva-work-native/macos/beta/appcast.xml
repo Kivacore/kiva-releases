@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>KIVA Work Native</title>
         <sparkle:bundleIdentifier>com.docyrus.kiva-work</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.6</title>
-            <pubDate>Fri, 25 Dec 2026 10:14:32 +0300</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <title>0.1.7</title>
+            <pubDate>Fri, 25 Dec 2026 13:59:08 +0300</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p><strong>Workflows are here.</strong> Turn on a workflow your administrator installed from the menu of a chat. KIVA asks before a request that needs your word, and you can allow it once, in this chat or always.</p>
-<p>A workflow’s result appears as a card that you can open on the canvas. Also, voice calls stay connected with Bluetooth headsets.</p>
+            <description><![CDATA[<p><strong>A much smaller app.</strong> KIVA Work Native is now an optimized build and takes about 210 MB instead of 350 MB.</p>
+<p>It includes everything from 0.1.6: workflows with your approval for each request, and voice calls that stay connected with Bluetooth headsets.</p>
 ]]></description>
-            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.6/KIVA-Work-Native-0.1.6-mac-arm64.dmg" length="116967540" type="application/octet-stream" sparkle:edSignature="xuozYOwYDurKY0u0LMRQdE3pLIczv82oAs3OuC/KZtmXuKIf4K1Onj9UM2BAVtAgGFUHtng10adSX+XOBPVWBQ=="></enclosure>
+            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.7/KIVA-Work-Native-0.1.7-mac-arm64.dmg" length="87170245" type="application/octet-stream" sparkle:edSignature="iKKRypVq/BU/ah+q1fWBge3q43weO/iHFJG1clmV8dirH+pWvnm3ZpQfHDwYp+wHeqOCZNhouL4WoGWftMdvBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: irgk9A3KcrW6xibA+vDzlyd2moC2DBJ6nxIM5alB/Q5Cpc6WN44/QJE0x1CI8dn6azjScCppQfVpbBltvGeACg==
-length: 1660
+edSignature: kCgczi1bH0RYmGjfrobYTooKQWLycaz9B4oDh63w1AGsO9rd7La8wMKHsuIysx0OQ41INjaNlfp5pMbA5EVADQ==
+length: 1583
 -->
