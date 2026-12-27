@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>KIVA Work Native</title>
         <sparkle:bundleIdentifier>com.docyrus.kiva-work</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.7</title>
-            <pubDate>Fri, 25 Dec 2026 13:59:08 +0300</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <title>0.1.8</title>
+            <pubDate>Sun, 27 Dec 2026 19:39:51 +0300</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p><strong>A much smaller app.</strong> KIVA Work Native is now an optimized build and takes about 210 MB instead of 350 MB.</p>
-<p>It includes everything from 0.1.6: workflows with your approval for each request, and voice calls that stay connected with Bluetooth headsets.</p>
+            <description><![CDATA[<p><strong>Eleven languages, all the way through.</strong> Every page, menu, dialog and message of the app now speaks your language: Arabic, Dutch, English, French, German, Greek, Italian, Portuguese, Slovenian, Spanish and Turkish.</p>
+<p>The Dock icon shows when the agent has finished while the app is in the background.</p>
 ]]></description>
-            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.7/KIVA-Work-Native-0.1.7-mac-arm64.dmg" length="87170245" type="application/octet-stream" sparkle:edSignature="iKKRypVq/BU/ah+q1fWBge3q43weO/iHFJG1clmV8dirH+pWvnm3ZpQfHDwYp+wHeqOCZNhouL4WoGWftMdvBg=="></enclosure>
+            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.8/KIVA-Work-Native-0.1.8-mac-arm64.dmg" length="99830970" type="application/octet-stream" sparkle:edSignature="mgsZKl0fuJgQ3oNgCCkwzlC1lzRB1g29wi+Y9uXJ1bxZnINxU1Y7ozt20F8IMuvI2bfJSVcdk/sVwPvSzWfiAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kCgczi1bH0RYmGjfrobYTooKQWLycaz9B4oDh63w1AGsO9rd7La8wMKHsuIysx0OQ41INjaNlfp5pMbA5EVADQ==
-length: 1583
+edSignature: WU61Qg+psuj+Qml5zBlPiTForqslngyncVR3Ns0xuuqaynvfjshX7ybsW8fV9WXrQBabfbA375MfxZfMv5MeDA==
+length: 1632
 -->
