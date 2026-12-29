@@ -5,23 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>KIVA Work Native</title>
         <sparkle:bundleIdentifier>com.docyrus.kiva-work</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.11</title>
-            <pubDate>Tue, 29 Dec 2026 18:34:07 +0300</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+            <title>0.1.12</title>
+            <pubDate>Tue, 29 Dec 2026 22:50:37 +0300</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h2>What’s new</h2>
 <ul>
-<li><strong>Approve and answer requests in the app.</strong> When an automation asks for your approval or for information, its notification opens the request. Fill in the fields, add a comment, and approve, reject or submit. <strong>View all requests</strong> in Notifications lists what waits for you, what was answered and what you started.</li>
-<li><strong>Richer notifications.</strong> Notifications can show cards with details, pictures and forms.</li>
-<li>KIVA apps on the canvas always open their released version.</li>
+<li><strong>Make a command by asking.</strong> Tell the agent to turn a task into a / command, or to change one you have. You see its name, description and full text, and nothing is saved until you approve it.</li>
+<li><strong>Your workspace’s own apps open signed in.</strong> Apps your workspace published at kiva.work open on the canvas with your KIVA account.</li>
+<li><strong>Clearer messages when a model is busy.</strong> The app says whether the AI provider, KIVA or your own plan turned a request down.</li>
+<li><strong>Fixed:</strong> some messages with a pasted line break could end with “The agent received an unreadable host reply.”</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.11/KIVA-Work-Native-0.1.11-mac-arm64.dmg" length="99935503" type="application/octet-stream" sparkle:edSignature="oCK0xe5lhWIOS7lbhBFf+047D/70BZ4hgJsi4KF7iQQG1fHMqR0JmZwVKF2WAdvh5UVbwPB/3HOUpZYcH103Dw=="></enclosure>
+            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.12/KIVA-Work-Native-0.1.12-mac-arm64.dmg" length="99964318" type="application/octet-stream" sparkle:edSignature="LKSZABEaDW1TVZdDilQgB4YFc7uM3GGZuhaPLpl9u62hha5y7O9ozBWDYDYiyWDCSr30bI4MsABaozV3XTIoBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PUIte77EalpiXWMW2msUZt8stvEeFBuHyPz4v7K03BXAx0Xwcrd8874BbgyybpU4/+cpuEhamkACVNXq66vlCw==
-length: 1870
+edSignature: CwZTLZTNTXDzSVC0iUj6x1CEzmFoqPMj75o4bKxEC3Ygj+jsPlCNGeYv14RC2dSX2EWusBLDPpuFCv/c6cTEBg==
+length: 1999
 -->
