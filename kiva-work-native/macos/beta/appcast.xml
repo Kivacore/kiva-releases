@@ -5,24 +5,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>KIVA Work Native</title>
         <sparkle:bundleIdentifier>com.docyrus.kiva-work</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.12</title>
-            <pubDate>Tue, 29 Dec 2026 22:50:37 +0300</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+            <title>0.1.13</title>
+            <pubDate>Fri, 01 Jan 2027 19:38:22 +0300</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h2>What’s new</h2>
 <ul>
-<li><strong>Make a command by asking.</strong> Tell the agent to turn a task into a / command, or to change one you have. You see its name, description and full text, and nothing is saved until you approve it.</li>
-<li><strong>Your workspace’s own apps open signed in.</strong> Apps your workspace published at kiva.work open on the canvas with your KIVA account.</li>
-<li><strong>Clearer messages when a model is busy.</strong> The app says whether the AI provider, KIVA or your own plan turned a request down.</li>
-<li><strong>Fixed:</strong> some messages with a pasted line break could end with “The agent received an unreadable host reply.”</li>
+<li><strong>The agent uses web pages for you.</strong> Ask it to open a website on the canvas, and it reads, clicks, fills in forms and takes pictures there while you watch. It asks before it acts, and always asks for passwords, one-time codes and card fields. Website sign-ins stay on this Mac until you sign out or clear them in Preferences → Account and Sync.</li>
+<li><strong>Allow once, in this session, or always.</strong> You can now choose how long an approval lasts, for websites, commands, programs, databases and pages. What you always allow is kept in your KIVA account, so it’s there on your other Macs too. See and remove all of it on one page in Preferences.</li>
+<li><strong>More from plugins.</strong> Plugins can bring their own / commands, ask you to fill in a form, and work in pages the agent makes for you. KIVA asks before a plugin or an MCP server gets a new kind of your data.</li>
+<li><strong>App tabs show where you are.</strong> The address bar of a KIVA app has the app’s name and its page.</li>
+<li><strong>Security improvements</strong> across approvals, sign-out, the terminal and Team Chat.</li>
+<li><strong>Fixed:</strong> the calendar opens on the canvas again.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.12/KIVA-Work-Native-0.1.12-mac-arm64.dmg" length="99964318" type="application/octet-stream" sparkle:edSignature="LKSZABEaDW1TVZdDilQgB4YFc7uM3GGZuhaPLpl9u62hha5y7O9ozBWDYDYiyWDCSr30bI4MsABaozV3XTIoBg=="></enclosure>
+            <enclosure url="https://github.com/Kivacore/kiva-releases/releases/download/kiva-work-native-v0.1.13/KIVA-Work-Native-0.1.13-mac-arm64.dmg" length="101943393" type="application/octet-stream" sparkle:edSignature="BbtMSz/XsNXTAQ/sZeYxw7AS7kErUvYZ0f1HQCiOhMLtN9aqQX5OfkppalNH350ozhW5O5D7IPCmp89PFeqEAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CwZTLZTNTXDzSVC0iUj6x1CEzmFoqPMj75o4bKxEC3Ygj+jsPlCNGeYv14RC2dSX2EWusBLDPpuFCv/c6cTEBg==
-length: 1999
+edSignature: +EsoBQFWVc1epUVqH95CtdTYHcI6n+dYJImj8vgPHJf8IQDj1zrUjqJA5wqhw7FOrowvNil3da+b16Rumfw/Ag==
+length: 2551
 -->
